@@ -1,0 +1,28 @@
+# Security policy, review tooling and the security design.
+/CODEOWNERS @wodoro @alvasw
+/.github/ @wodoro @alvasw
+/SECURITY.md @wodoro @alvasw
+/docs/DESIGN.md @wodoro @alvasw
+/docs/linux.md @wodoro @alvasw
+/docs/macos.md @wodoro @alvasw
+/docs/windows.md @wodoro @alvasw
+
+# Sandbox policy, enforcement, platform backends, relay, CLI and their tests.
+/crates/ @wodoro @alvasw
+
+# Dependencies, the Rust toolchain and build inputs.
+/Cargo.toml @wodoro @alvasw
+/Cargo.lock @wodoro @alvasw
+/deny.toml @wodoro @alvasw
+/supply-chain/ @wodoro @alvasw
+/rust-toolchain.toml @wodoro @alvasw
+/rust-toolchain.sha256 @wodoro @alvasw
+/rustup-init.sha256 @wodoro @alvasw
+/keys/ @wodoro @alvasw
+/link/ @wodoro @alvasw
+/tools/ @wodoro @alvasw
+/.gitattributes @wodoro @alvasw
+
+# Release building and verification. README.md documents how to verify a release.
+/scripts/ @wodoro @alvasw
+/README.md @wodoro @alvasw

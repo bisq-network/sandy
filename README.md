@@ -1517,6 +1517,15 @@ Bisq DAO approval. Read the [announcement on contributions and compensation](htt
 Report suspected security issues privately using **Report a vulnerability** on the
 [Sandy Security Advisories page](https://github.com/bisq-network/sandy/security/advisories). See the [security policy](SECURITY.md) for what to include.
 
+### Sign off on and GPG-sign every commit
+
+Each commit you submit must include a `Signed-off-by` trailer and a GPG signature. Use `git commit -s -S` to add both.
+
+- `-s` adds `Signed-off-by: Your Name <you@example.org>` to the commit message using your Git committer name and email. By signing off, you certify that your contribution meets the terms of the [Developer Certificate of Origin 1.1](DCO).
+- `-S` signs the commit with your GPG key. See [GitHub's instructions for signing commits](https://docs.github.com/en/authentication/managing-commit-signature-verification/signing-commits).
+
+If your latest local commit is missing either, run `git commit --amend --no-edit -s -S`.
+
 ## Building and testing
 
 ```sh
